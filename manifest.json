@@ -1,0 +1,11 @@
+{
+  "name": "BDR Pulse",
+  "version": "0.3.0",
+  "manifest_version": 3,
+  "permissions": ["activeTab", "scripting", "storage", "alarms"],
+  "action": { "default_title": "Toggle BDR Pulse" },
+  "background": { "service_worker": "worker.js" },
+  "web_accessible_resources": [
+    { "resources": ["panel.html"], "matches": ["https://*/*"] }
+  ]
+}
